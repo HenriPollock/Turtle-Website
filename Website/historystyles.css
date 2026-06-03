@@ -1,0 +1,91 @@
+.header {
+    background-color: #67a1db;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.headerlogo a {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+.headerlinks {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 25px;
+    font-size: large;
+}
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+.Submit {
+    left: 25px;
+}
+:root {
+    --primary-color: #1e3f20;
+    --secondary-color: #3b6e4c;
+    --accent-color: #c28d4b;
+    --text-dark: #222222;
+    --bg-light: #fdfdfb;
+    --bg-card: #ffffff;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Georgia', serif; /* Editorial, historical font feel */
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+    line-height: 1.8;
+}
+
+/* Hero Banner */
+.hero {
+    background-color: var(--primary-color);
+    background-image: linear-gradient(rgba(30, 63, 32, 0.8), rgba(30, 63, 32, 0.9)), 
+                      url('https://picsum.photos/1200/500?random=turtle');
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    text-align: center;
+    padding: 6rem 1rem;
+}
+
+h1 {
+    font-size: 3rem;
+    margin: 0;
+    font-weight: normal;
+    letter-spacing: 1px;text-align: center;
+}
+.main-container {
+    max-width: 850px;
+    margin: 3rem auto;
+    padding: 0 1.5rem;
+}
+.historyintro {
+    font-size: 1.2rem;
+    color: #444;
+    padding-bottom: 2rem;
+    margin-bottom: 3rem;
+}
+.historyera {
+    margin-bottom: 4rem;
+    padding: 2.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+}
+.historyerabadge {
+    display: inline-block;
+    background-color: green;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 0.2rem 0.6rem;
+    font-weight: bold;
+}

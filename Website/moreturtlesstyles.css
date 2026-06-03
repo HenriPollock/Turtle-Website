@@ -1,0 +1,70 @@
+.header {
+    background-color: #67a1db;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.headerlogo a {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+.headerlinks {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 25px;
+    font-size: large;
+}
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+}
+.Submit {
+    left: 25px;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7faf8;
+    margin: 0;
+    color: #333;
+}
+
+.tableee {
+    max-width: 1100px;
+    margin: 0 auto;
+    background: #ffc6c6;
+    border: 10px solid black;
+}
+
+table {
+    width: 100%;
+    text-align: left;
+    border: 10px solid black;
+}
+
+th {
+    background-color: #2c5e3b;
+    color: white
+}
+td.labels {
+    background-color: white;
+    font-weight: bold;
+    color: #2c5e3b;
+    width: 15%;
+    min-width: 140px;
+}
+td {
+    padding: 1rem;
+    border: 1px solid #e0e0e0;
+    font-size: 0.95rem;
+    vertical-align: top;
+    line-height: 1.5;
+}
+#tyup {
+    text-align: center;
+}

@@ -1,0 +1,74 @@
+.header {
+    background-color: #67a1db;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.headerlogo a {
+    color: #ffffff;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+.headerlinks {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 25px;
+    font-size: large;
+}
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+}
+.Submit {
+    left: 25px;
+}
+.titlee {
+    max-width: 900px;
+    margin: 0 auto;
+}
+h1 {
+    text-align: center;
+    color: #2c5e3b;
+    margin-bottom: 2rem;
+    font-size: 2.5rem;
+}
+.cardcompare {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.card {
+    flex: 1;
+    background: #ffffff;
+    padding: 2rem;
+    border: #2c5e3b solid 0.75rem;
+}
+h2 {
+    margin-top: 0;
+    font-size: 1.8rem;
+}
+
+.turtle h2 { color: #2c5e3b; }
+.tortoise h2 { color: #8b5a2b; }
+ul {
+    padding-left: 1.2rem;
+    margin: 0;
+}
+li {
+    margin-bottom: 1rem;
+}
+strong {
+    color: #111;
+}
+.mainrule {
+    background-color: #eef5f0;
+    padding: 1.5rem;
+    border-radius: 4px;
+    margin-top: 3rem;
+}
